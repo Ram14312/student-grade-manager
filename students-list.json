@@ -1,0 +1,259 @@
+{
+    "student ": [
+        {
+            "1": {
+                "name": "Abilash",
+                "subject_with_score": [
+                    {
+                        "Telugu": 40,
+                        "English": 80,
+                        "Mathematics": 90,
+                        "Physics": 75,
+                        "Biology": 68,
+                        "Social-studies": 74
+                    }
+                ]
+            }
+        },
+        {
+            "2": {
+                "id": 2,
+                "name": "Afshana",
+                "subject_with_score": [
+                    {
+                        "Telugu": 50,
+                        "English": 68,
+                        "Mathematics": 87,
+                        "Physics": 56,
+                        "Biology": 60,
+                        "Social-studies": 65
+                    }
+                ]
+            }
+        },
+        {
+            "3": {
+                "id": 3,
+                "name": "bhargav",
+                "subject_with_score": [
+                    {
+                        "Telugu": 60,
+                        "English": 72,
+                        "Mathematics": 90,
+                        "Physics": 65,
+                        "Biology": 70,
+                        "Social-studies": 80
+                    }
+                ]
+            }
+        },
+        {
+            "4": {
+                "id": 4,
+                "name": "bhavani",
+                "subject_with_score": [
+                    {
+                        "Telugu": 37,
+                        "English": 52,
+                        "Mathematics": 75,
+                        "Physics": 70,
+                        "Biology": 54,
+                        "Social-studies": 62
+                    }
+                ]
+            }
+        },
+        {
+            "5": {
+                "id": 5,
+                "name": "charan",
+                "subject_with_score": [
+                    {
+                        "Telugu": 67,
+                        "English": 82,
+                        "Mathematics": 75,
+                        "Physics": 68,
+                        "Biology": 80,
+                        "Social-studies": 72
+                    }
+                ]
+            }
+        },
+        {
+            "6": {
+                "id": 6,
+                "name": "deepthi",
+                "subject_with_score": [
+                    {
+                        "Telugu": 60,
+                        "English": 70,
+                        "Mathematics": 75,
+                        "Physics": 52,
+                        "Biology": 48,
+                        "Social-studies": 52
+                    }
+                ]
+            }
+        },
+        {
+            "7": {
+                "id": 7,
+                "name": "eswar",
+                "subject_with_score": [
+                    {
+                        "Telugu": 60,
+                        "English": 40,
+                        "Mathematics": 50,
+                        "Physics": 52,
+                        "Biology": 42,
+                        "Social-studies": 32
+                    }
+                ]
+            }
+        },
+        {
+            "8": {
+                "id": 8,
+                "name": "faruk",
+                "subject_with_score": [
+                    {
+                        "Telugu": 70,
+                        "English": 72,
+                        "Mathematics": 60,
+                        "Physics": 64,
+                        "Biology": 68,
+                        "Social-studies": 67
+                    }
+                ]
+            }
+        },
+        {
+            "9": {
+                "id": 9,
+                "name": "gokul",
+                "subject_with_score": [
+                    {
+                        "Telugu": 54,
+                        "English": 78,
+                        "Mathematics": 82,
+                        "Physics": 72,
+                        "Biology": 82,
+                        "Social-studies": 72
+                    }
+                ]
+            }
+        },
+        {
+            "10": {
+                "id": 10,
+                "name": "harathi",
+                "subject_with_score": [
+                    {
+                        "Telugu": 54,
+                        "English": 80,
+                        "Mathematics": 90,
+                        "Physics": 72,
+                        "Biology": 82,
+                        "Social-studies": 78
+                    }
+                ]
+            }
+        },
+        {
+            "11": {
+                "id": 11,
+                "name": "harika",
+                "subject_with_score": [
+                    {
+                        "Telugu": 68,
+                        "English": 92,
+                        "Mathematics": 78,
+                        "Physics": 64,
+                        "Biology": 78,
+                        "Social-studies": 82
+                    }
+                ]
+            }
+        },
+        {
+            "12": {
+                "id": 12,
+                "name": "Indira",
+                "subject_with_score": [
+                    {
+                        "Telugu": 60,
+                        "English": 40,
+                        "Mathematics": 50,
+                        "Physics": 52,
+                        "Biology": 42,
+                        "Social-studies": 62
+                    }
+                ]
+            }
+        },
+        {
+            "13": {
+                "id": 13,
+                "name": "jwarittha",
+                "subject_with_score": [
+                    {
+                        "Telugu": 88,
+                        "English": 90,
+                        "Mathematics": 92,
+                        "Physics": 82,
+                        "Biology": 72,
+                        "Social-studies": 72
+                    }
+                ]
+            }
+        },
+        {
+            "14": {
+                "id": 14,
+                "name": "kanchana",
+                "subject_with_score": [
+                    {
+                        "Telugu": 52,
+                        "English": 38,
+                        "Mathematics": 63,
+                        "Physics": 50,
+                        "Biology": 52,
+                        "Social-studies": 88
+                    }
+                ]
+            }
+        },
+        {
+            "15": {
+                "id": 15,
+                "name": "lavanya",
+                "subject_with_score": [
+                    {
+                        "Telugu": 88,
+                        "English": 80,
+                        "Mathematics": 72,
+                        "Physics": 63,
+                        "Biology": 68,
+                        "Social-studies": 81
+                    }
+                ]
+            }
+        },
+        {
+            "16": {
+                "id": 16,
+                "name": "Ram",
+                "subject_with_score": [
+                    {
+                        "Telugu": 40,
+                        "English": 80,
+                        "Mathematics": 90,
+                        "Physics": 75,
+                        "Biology": 68,
+                        "Social-studies": 74
+                    }
+                ]
+            }
+        }
+    ]
+}
